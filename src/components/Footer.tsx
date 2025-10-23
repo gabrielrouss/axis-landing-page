@@ -40,15 +40,6 @@ const Footer = () => {
         { label: "Contato", action: () => scrollToSection("cta") },
       ],
     },
-    {
-      title: "Legal",
-      links: [
-        { label: "Termos de Uso", action: () => {} },
-        { label: "Política de Privacidade", action: () => {} },
-        { label: "LGPD", action: () => {} },
-        { label: "Cookies", action: () => {} },
-      ],
-    },
   ];
 
   const socialLinks = [

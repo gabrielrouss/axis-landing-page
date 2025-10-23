@@ -1,11 +1,10 @@
 import Header from "@/components/Header";
 import HeroSection from "@/components/HeroSection";
-import ProblemSection from "@/components/ProblemSection";
-import SolutionSection from "@/components/SolutionSection";
-import BenefitsSection from "@/components/BenefitsSection";
-import CompaniesSection from "@/components/CompaniesSection";
-import TestimonialsSection from "@/components/TestimonialsSection";
-import CTASection from "@/components/CTASection";
+import AboutAxisSection from "@/components/AboutAxisSection";
+import FeaturesSection from "@/components/FeaturesSection";
+import ContactSection from "@/components/ContactSection";
+import AboutXimenesSection from "@/components/AboutXimenesSection";
+import WhatsAppSection from "@/components/WhatsAppSection";
 import Footer from "@/components/Footer";
 
 export default function Home() {
@@ -13,12 +12,11 @@ export default function Home() {
     <main className="min-h-screen">
       <Header />
       <HeroSection />
-      <ProblemSection />
-      <SolutionSection />
-      <BenefitsSection />
-      <CompaniesSection />
-      <TestimonialsSection />
-      <CTASection />
+      <AboutAxisSection />
+      <FeaturesSection />
+      <ContactSection />
+      <AboutXimenesSection />
+      <WhatsAppSection />
       <Footer />
     </main>
   );
