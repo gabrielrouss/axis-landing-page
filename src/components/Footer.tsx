@@ -56,15 +56,15 @@ const Footer = () => {
 
   return (
     <footer className="bg-axis-navy text-white">
-      <div className="container mx-auto px-4 py-16">
-        <div className="grid grid-cols-1 lg:grid-cols-4 gap-12">
+      <div className="container mx-auto px-4 py-12 md:py-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12">
           {/* Company Info */}
           <motion.div
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
-            className="lg:col-span-1"
+            className="md:col-span-2 lg:col-span-1"
           >
             <div className="flex items-center space-x-2 mb-6">
               <div className="w-10 h-10 axis-gradient rounded-lg flex items-center justify-center">
@@ -120,28 +120,30 @@ const Footer = () => {
           ))}
         </div>
 
-        <Separator className="my-12 bg-white/20" />
+        <Separator className="my-8 md:my-12 bg-white/20" />
 
-        <div className="flex flex-col lg:flex-row justify-between items-center space-y-6 lg:space-y-0">
+        <div className="flex flex-col md:flex-row lg:flex-row justify-between items-center space-y-6 md:space-y-0">
           {/* Social Links */}
           <motion.div
             initial={{ opacity: 0, x: -50 }}
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
-            className="flex items-center space-x-6"
+            className="flex flex-col sm:flex-row items-center space-y-4 sm:space-y-0 sm:space-x-6"
           >
             <span className="text-white/80">Siga-nos:</span>
-            {socialLinks.map((social, index) => (
-              <a
-                key={index}
-                href={social.href}
-                aria-label={social.label}
-                className="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-axis-blue transition-colors duration-200"
-              >
-                <social.icon className="w-5 h-5" />
-              </a>
-            ))}
+            <div className="flex items-center space-x-4">
+              {socialLinks.map((social, index) => (
+                <a
+                  key={index}
+                  href={social.href}
+                  aria-label={social.label}
+                  className="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-axis-blue transition-colors duration-200"
+                >
+                  <social.icon className="w-5 h-5" />
+                </a>
+              ))}
+            </div>
           </motion.div>
 
           {/* Certifications */}
@@ -150,7 +152,7 @@ const Footer = () => {
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
-            className="flex items-center space-x-6"
+            className="flex flex-col sm:flex-row items-center space-y-4 sm:space-y-0 sm:space-x-6"
           >
             {certifications.map((cert, index) => (
               <div key={index} className="flex items-center space-x-2">
@@ -161,7 +163,7 @@ const Footer = () => {
           </motion.div>
         </div>
 
-        <Separator className="my-8 bg-white/20" />
+        <Separator className="my-6 md:my-8 bg-white/20" />
 
         <motion.div
           initial={{ opacity: 0, y: 20 }}

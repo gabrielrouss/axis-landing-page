@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Play, Zap, Shield, TrendingUp } from "lucide-react";
+import { Zap, Shield, TrendingUp, ArrowDown } from "lucide-react";
 import { useMemo } from "react";
 
 const HeroSection = () => {
@@ -126,7 +126,7 @@ const HeroSection = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4, duration: 0.8 }}
-            className="text-5xl md:text-7xl font-bold mb-6 leading-tight"
+            className="text-4xl md:text-7xl font-bold mb-6 leading-tight"
           >
             Nunca mais se preocupe com{" "}
             <span className="relative">
@@ -135,7 +135,7 @@ const HeroSection = () => {
                 initial={{ width: 0 }}
                 animate={{ width: "100%" }}
                 transition={{ delay: 1.2, duration: 0.8 }}
-                className="absolute bottom-2 left-0 h-3 bg-white/30 -z-10"
+                className="absolute bottom-1 md:bottom-2 left-0 h-2 md:h-3 bg-white/30 -z-10"
               />
             </span>{" "}
             que não pagam
@@ -146,7 +146,7 @@ const HeroSection = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.6, duration: 0.8 }}
-            className="text-xl md:text-2xl mb-8 text-white/90 max-w-3xl mx-auto leading-relaxed"
+            className="text-lg md:text-2xl mb-8 text-white/90 max-w-3xl mx-auto leading-relaxed"
           >
             O AXIS é a plataforma que transforma a cobrança em um processo automático e eficiente, aumentando seus
             recebimentos e eliminando o estresse de cobrar clientes.
@@ -160,48 +160,13 @@ const HeroSection = () => {
             className="flex flex-col sm:flex-row gap-4 justify-center items-center"
           >
             <Button
-              onClick={() => scrollToSection("cta")}
+              onClick={() => scrollToSection("about-axis")}
               size="lg"
-              className="bg-white text-axis-blue hover:bg-white/90 transition-all duration-300 transform hover:scale-105 px-8 py-4 text-lg font-semibold hover:text-axis-blue"
+              className="bg-white text-axis-blue hover:bg-white/90 transition-all duration-300 transform hover:scale-105 px-8 py-4 text-lg font-semibold hover:text-axis-blue w-full sm:w-auto"
             >
-              Teste Grátis por 30 Dias
-              <ArrowRight className="ml-2 w-5 h-5" />
+              Conhecer funcionalidades
+              <ArrowDown className="ml-2 w-5 h-5" />
             </Button>
-
-            <Button
-              onClick={() => scrollToSection("solution")}
-              variant="outline"
-              size="lg"
-              className="bg-white text-axis-blue hover:bg-white/90 transition-all duration-300 transform hover:scale-105 px-8 py-4 text-lg font-semibold hover:text-axis-blue"
-            >
-              <Play className="mr-2 w-5 h-5" />
-              Ver Como Funciona
-            </Button>
-          </motion.div>
-
-          {/* Stats */}
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 1, duration: 0.8 }}
-            className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16 pt-16 border-t border-white/20"
-          >
-            {[
-              { number: "25%", label: "Mais Recebimentos" },
-              { number: "40%", label: "Menos Inadimplência" },
-              { number: "80%", label: "Menos Trabalho Manual" },
-            ].map((stat, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, scale: 0.8 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ delay: 1.2 + index * 0.2, duration: 0.6 }}
-                className="text-center"
-              >
-                <div className="text-4xl md:text-5xl font-bold mb-2">{stat.number}</div>
-                <div className="text-white/80 text-lg">{stat.label}</div>
-              </motion.div>
-            ))}
           </motion.div>
         </motion.div>
       </div>
@@ -211,7 +176,7 @@ const HeroSection = () => {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 2, duration: 1 }}
-        className="absolute bottom-8 left-1/2 transform -translate-x-1/2"
+        className="absolute bottom-8 left-1/2 transform -translate-x-1/2 hidden sm:block"
       >
         <motion.div
           animate={{ y: [0, 10, 0] }}

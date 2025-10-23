@@ -24,10 +24,10 @@ const FeatureShowcase = ({ title, description, image, imagePosition, badge }: Fe
   };
 
   return (
-    <section className="py-20">
+    <section className="py-12 md:py-20">
       <div className="container mx-auto px-4">
         <div
-          className={`grid grid-cols-1 md:grid-cols-2 gap-12 items-center ${
+          className={`grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center ${
             imagePosition === "right" ? "md:grid-flow-col-dense" : ""
           }`}
         >

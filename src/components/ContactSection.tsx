@@ -28,18 +28,18 @@ const ContactSection = () => {
   };
 
   return (
-    <section id="contact" className="py-20 bg-white">
+    <section id="contact" className="py-12 md:py-20 bg-white">
       <div className="container mx-auto px-4">
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
-          className="text-center mb-16"
+          className="text-center mb-12 md:mb-16"
         >
           <Badge className="mb-4 px-4 py-2 text-sm font-medium bg-axis-blue/10 text-axis-blue">Entre em Contato</Badge>
-          <h2 className="text-4xl md:text-5xl font-bold text-axis-navy mb-6">Vamos Conversar?</h2>
-          <p className="text-xl text-axis-gray max-w-3xl mx-auto leading-relaxed">
+          <h2 className="text-3xl md:text-5xl font-bold text-axis-navy mb-6">Vamos Conversar?</h2>
+          <p className="text-lg md:text-xl text-axis-gray max-w-3xl mx-auto leading-relaxed">
             Tem alguma dúvida ou gostaria de saber mais sobre a AXIS? Preencha o formulário abaixo e nossa equipe
             entrará em contato.
           </p>
@@ -52,7 +52,7 @@ const ContactSection = () => {
           viewport={{ once: true }}
           className="max-w-2xl mx-auto"
         >
-          <Card className="p-8 shadow-lg border-2 border-gray-100">
+          <Card className="p-6 md:p-8 shadow-lg border-2 border-gray-100">
             <form onSubmit={handleSubmit} className="space-y-6">
               <div>
                 <label htmlFor="name" className="block text-sm font-medium text-axis-navy mb-2">
